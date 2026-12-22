@@ -18,6 +18,12 @@ throughput ingest, integritas jangka panjang, dan lapisan metadata/pencarian.
 
 ## Bukti eksperimen (Desember 2026)
 
+> **Update 22 Desember 2026:** pengukuran korpus asli lengkap
+> (30.430 PDF, 122,2 GB, dua VM storage) mengoreksi tiga keputusan
+> sintetis di bawah. Keputusan yang berlaku ada di `DESIGN.md`:
+> compress-first selalu (sniff dibuang), dedup whole-file sejak awal,
+> CDC fase 2 opsional. Bagian di bawah dipertahankan sebagai riwayat.
+
 Eksperimen chunking vs kompresi pada korpus mirip skripsi (23 file, 83 MB)
 plus pasangan revisi asli arXiv v1→v7 menghasilkan tiga keputusan:
 
