@@ -5,6 +5,8 @@ kerja berurutan: tiap milestone dipecah jadi task seukuran satu PR, lengkap
 dengan kriteria selesai. Urutan penting — jangan lompat ke optimasi sebelum
 kebenaran (correctness) dan kontrak durability-nya beres.
 
+> Urutan PR yang berlaku dan checklist eksekusinya ada di `IMPLEMENTATION-CHECKLIST.md` (menyelaraskan dokumen ini dengan `DESIGN.md`); bila bertentangan, checklist dan `DESIGN.md` yang berlaku.
+
 ## Target workload
 
 - File skripsi PDF 2–10 MB, total arsip ~200 GB (20.000–100.000 file)
